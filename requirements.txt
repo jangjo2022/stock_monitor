@@ -1,0 +1,6 @@
+flask>=2.3.0
+yfinance>=0.2.36
+pandas>=2.0.0
+numpy>=1.24.0
+FinanceDataReader>=0.9.0
+requests>=2.28.0

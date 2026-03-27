@@ -1,0 +1,141 @@
+{
+  "stocks": [
+    {
+      "ticker": "000520.KS",
+      "name": "삼일제약",
+      "avgPrice": 10420.0,
+      "shares": 1000.0,
+      "folder": "1773990531855"
+    },
+    {
+      "ticker": "168360.KQ",
+      "name": "펨트론",
+      "avgPrice": 25400,
+      "shares": 200,
+      "folder": "1773990565820"
+    },
+    {
+      "ticker": "228760.KQ",
+      "name": "지노믹트리",
+      "avgPrice": 22450,
+      "shares": 725,
+      "folder": "default"
+    },
+    {
+      "ticker": "005380.KS",
+      "name": "현대차",
+      "avgPrice": 540000.0,
+      "shares": 25.0,
+      "folder": "1773990531855"
+    },
+    {
+      "ticker": "005490.KS",
+      "name": "POSCO홀딩스",
+      "avgPrice": 360450.0,
+      "shares": 50.0,
+      "folder": "1773990531855"
+    },
+    {
+      "ticker": "0089D0.KS",
+      "name": "KODEX 금융고배당TOP10",
+      "avgPrice": 13413,
+      "shares": 200,
+      "folder": "default"
+    },
+    {
+      "ticker": "153270.KS",
+      "name": "KIWOOM 코스피100",
+      "avgPrice": 63710,
+      "shares": 35,
+      "folder": "default"
+    },
+    {
+      "ticker": "229200.KS",
+      "name": "KODEX 코스닥150",
+      "avgPrice": 20230,
+      "shares": 100,
+      "folder": "1773990565820"
+    },
+    {
+      "ticker": "441640.KS",
+      "name": "KODEX 미국배당커버드콜액티브",
+      "avgPrice": 12890,
+      "shares": 100,
+      "folder": "default"
+    },
+    {
+      "ticker": "233740.KS",
+      "name": "KODEX 코스닥150레버리지",
+      "avgPrice": 18119,
+      "shares": 1300,
+      "folder": "default"
+    },
+    {
+      "ticker": "462330.KS",
+      "name": "KODEX 2차전지산업레버리지",
+      "avgPrice": 1698,
+      "shares": 15000.0,
+      "folder": "default"
+    },
+    {
+      "ticker": "069500.KS",
+      "name": "KODEX 200",
+      "avgPrice": 82315,
+      "shares": 90,
+      "folder": "1773990565820"
+    },
+    {
+      "ticker": "487240.KS",
+      "name": "KODEX AI전력핵심설비",
+      "avgPrice": 34005,
+      "shares": 100,
+      "folder": "1773990565820"
+    },
+    {
+      "ticker": "0080G0.KS",
+      "name": "KODEX 방산TOP10",
+      "avgPrice": 14410,
+      "shares": 140,
+      "folder": "1773990565820"
+    },
+    {
+      "ticker": "445290.KS",
+      "name": "KODEX 로봇액티브",
+      "avgPrice": 33357,
+      "shares": 279.0,
+      "folder": "1773990531855"
+    },
+    {
+      "ticker": "237350.KS",
+      "name": "KODEX 코스피100",
+      "avgPrice": 66599,
+      "shares": 360,
+      "folder": "1773990531855"
+    },
+    {
+      "ticker": "461950.KS",
+      "name": "KODEX 2차전지핵심소재10",
+      "avgPrice": 6635,
+      "shares": 1600,
+      "folder": "1773990531855"
+    }
+  ],
+  "folders": [
+    {
+      "id": "default",
+      "name": "내종목"
+    },
+    {
+      "id": "1773990531855",
+      "name": "큰누님"
+    },
+    {
+      "id": "1773990565820",
+      "name": "장하윤"
+    },
+    {
+      "id": "1774334689266",
+      "name": "관심종목"
+    }
+  ]
+}
